@@ -8,6 +8,10 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=800&color=2DD4BF&center=true&vCenter=true&width=640&lines=APIs+and+microservices+on+.NET;EV+charging+backends+built+on+OCPP;MCP+servers+that+connect+AI+to+your+data;Dashboards%2C+POS+and+management+systems" alt="What we do" />
 </p>
 
+<p align="center">
+  <a href="https://informatic.company/"><img src="https://img.shields.io/badge/website-informatic.company-2dd4bf?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website: informatic.company" /></a>
+</p>
+
 ---
 
 ### 🏢 Who we are
